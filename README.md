@@ -4,6 +4,12 @@ Separates each hitter's and pitcher's true skill from park, opponent, and random
 needs to be shrunk at a given sample size, and checks the estimates the way front offices do: by predicting the next
 season.
 
+**Status:** the code is complete and tested on simulated players whose true skill is known. There, the model's error against
+true skill is 14% to 77% lower than the error of raw stats, for every stat and role. The results on real MLB seasons are not
+in this repository yet.
+
+![Share of each stat that is skill, by sample size (simulated data)](output_synthetic/fig_reliability.png)
+
 ## Quick start
 
 ```bash
